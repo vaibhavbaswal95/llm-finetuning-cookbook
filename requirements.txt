@@ -1,0 +1,13 @@
+torch>=2.0
+transformers>=4.40
+peft>=0.10
+trl>=0.8
+bitsandbytes>=0.43
+datasets>=2.18
+accelerate>=0.28
+sentencepiece>=0.1.99
+scipy>=1.11
+evaluate>=0.4
+rouge-score>=0.1.2
+wandb>=0.16
+jupyter>=1.0
